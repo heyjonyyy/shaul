@@ -2542,13 +2542,6 @@
       "status": "confirmed"
     },
     {
-      "id": "david-associated-with-messiah",
-      "source": "person:david",
-      "target": "concept:messiah",
-      "type": "associated_with",
-      "status": "confirmed"
-    },
-    {
       "id": "elohim-expresses-elohim",
       "source": "word:elohim-he",
       "target": "concept:elohim",
@@ -2687,13 +2680,6 @@
       "target": "concept:son-of-man",
       "type": "mentions",
       "status": "confirmed"
-    },
-    {
-      "id": "son-of-man-related-to-ancient-of-days",
-      "source": "concept:son-of-man",
-      "target": "concept:ancient-of-days",
-      "type": "related_to",
-      "status": "proposed"
     },
     {
       "id": "son-of-man-related-to-messiah",
