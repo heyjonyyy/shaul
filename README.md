@@ -126,7 +126,6 @@ See:
 - AGENTS.md
 - content/guide.md
 - content/templates/topic-v2.md
-- .github/instructions/shaul.instructions.md
 - .github/skill/obsidian/SKILL.md
 
 ## Acknowledgments
